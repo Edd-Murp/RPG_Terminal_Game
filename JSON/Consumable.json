@@ -1,0 +1,9 @@
+{
+  "Consumable": {
+      "Life Potion":{"heal": 50,
+        "value": 100
+      },
+      "Defense Potion": {"defense": 10,"value": 100, "turns": 5}
+
+  }
+}

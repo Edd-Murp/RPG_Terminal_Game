@@ -1,0 +1,42 @@
+{
+  "Common": {
+    "Goblin": {
+      "name": "Goblin",
+      "health": 100,
+      "mana": 50,
+      "toughness": 1,
+      "armor": 0,
+      "speed": 1,
+      "attack": 5
+    },
+    "Slime": {
+      "name": "Slime",
+      "health": 50,
+      "mana": 0,
+      "toughness": 0,
+      "armor": 0,
+      "speed": 1,
+      "attack": 5
+    }
+  },
+  "Rare": {
+    "Minotaur": {
+      "name": "Minotaur",
+      "health": 150,
+      "mana": 50,
+      "toughness": 5,
+      "armor": 2,
+      "speed": 3,
+      "attack": 15
+    },
+    "Bandit": {
+      "name": "Bandit",
+      "health": 100,
+      "mana": 100,
+      "toughness": 1,
+      "armor": 0,
+      "speed": 5,
+      "attack": 10
+    }
+  }
+}

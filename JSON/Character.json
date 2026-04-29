@@ -1,0 +1,14 @@
+{
+    "name": "Cleber",
+    "age": 100,
+    "health": 100,
+    "max_health": 100,
+    "mana": 100,
+    "max_mana": 100,
+    "toughness": 10,
+    "armor": 0,
+    "speed": 10,
+    "initiative": 1,
+    "attack": 20,
+    "inventory": {}
+}
